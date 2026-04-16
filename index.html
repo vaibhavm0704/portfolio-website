@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vaibhav M — Software Developer & AI Enthusiast</title>
+  <meta name="description" content="Portfolio of Vaibhav M — MCA student, Azure AI certified developer specializing in Python, Java, Computer Vision, and IoT solutions.">
+  <meta name="keywords" content="Vaibhav M, portfolio, software developer, AI, machine learning, computer vision, Python, Java">
+  <meta name="author" content="Vaibhav M">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Grain overlay -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <a href="#hero" class="nav__logo">V<span class="accent">.</span></a>
+    <div class="nav__links">
+      <a href="#about" class="nav__link" data-index="01">About</a>
+      <a href="#skills" class="nav__link" data-index="02">Skills</a>
+      <a href="#projects" class="nav__link" data-index="03">Projects</a>
+      <a href="#experience" class="nav__link" data-index="04">Experience</a>
+      <a href="#certifications" class="nav__link" data-index="05">Certs</a>
+      <a href="#contact" class="nav__link nav__link--cta" data-index="06">Contact</a>
+    </div>
+    <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about" class="mobile-menu__link" data-index="01">About</a>
+    <a href="#skills" class="mobile-menu__link" data-index="02">Skills</a>
+    <a href="#projects" class="mobile-menu__link" data-index="03">Projects</a>
+    <a href="#experience" class="mobile-menu__link" data-index="04">Experience</a>
+    <a href="#certifications" class="mobile-menu__link" data-index="05">Certifications</a>
+    <a href="#contact" class="mobile-menu__link" data-index="06">Contact</a>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero__bg-text" aria-hidden="true">VAIBHAV</div>
+    <div class="hero__content">
+      <p class="hero__greeting reveal">Hello, I'm</p>
+      <h1 class="hero__name reveal reveal--delay-1">
+        Vaibhav <span class="accent">M</span>
+      </h1>
+      <div class="hero__tagline reveal reveal--delay-2">
+        <span class="hero__line"></span>
+        <p>Software Developer & AI Enthusiast</p>
+      </div>
+      <p class="hero__description reveal reveal--delay-3">
+        MCA student with a passion for building intelligent systems — from computer vision models to IoT solutions. I turn ideas into real, working software.
+      </p>
+      <div class="hero__actions reveal reveal--delay-4">
+        <a href="#projects" class="btn btn--primary">View My Work</a>
+        <a href="#contact" class="btn btn--outline">Get In Touch</a>
+      </div>
+      <div class="hero__social reveal reveal--delay-4">
+        <a href="https://github.com/vaibhavm0704" target="_blank" rel="noopener" aria-label="GitHub" class="hero__social-link">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+        </a>
+        <a href="https://linkedin.com/in/vaibhav-m-b12a25391" target="_blank" rel="noopener" aria-label="LinkedIn" class="hero__social-link">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+        <a href="mailto:vaibhavm0704@gmail.com" aria-label="Email" class="hero__social-link">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="hero__scroll-indicator">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__number">01</span>
+        <h2 class="section__title">About Me</h2>
+        <div class="section__line"></div>
+      </div>
+      <div class="about__grid">
+        <div class="about__text reveal">
+          <p>
+            I'm a Master of Computer Applications student at <strong>Reva University, Bengaluru</strong>, building on a strong foundation from my BCA at Acharya Institute of Graduate Studies where I graduated with an <strong>8.88 CGPA</strong>.
+          </p>
+          <p>
+            My interests sit at the intersection of <strong>software development</strong> and <strong>artificial intelligence</strong>. I've worked on projects ranging from CNN-based facial expression recognition to IoT-enabled fire detection systems — always driven by the goal of creating technology that solves real problems.
+          </p>
+          <p>
+            When I'm not coding, I'm exploring new AI research, experimenting with cloud platforms, or picking up a new certification to broaden my skillset.
+          </p>
+        </div>
+        <div class="about__details reveal">
+          <div class="about__detail-item">
+            <span class="about__detail-label">Location</span>
+            <span class="about__detail-value">Bengaluru, India</span>
+          </div>
+          <div class="about__detail-item">
+            <span class="about__detail-label">Education</span>
+            <span class="about__detail-value">MCA (Pursuing)</span>
+          </div>
+          <div class="about__detail-item">
+            <span class="about__detail-label">Email</span>
+            <a href="mailto:vaibhavm0704@gmail.com" class="about__detail-value about__detail-value--link">vaibhavm0704@gmail.com</a>
+          </div>
+          <div class="about__detail-item">
+            <span class="about__detail-label">Interests</span>
+            <span class="about__detail-value">Machine Learning, Mobile App Dev, Frontend Dev, AI, Computer Vision, IoT</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__number">02</span>
+        <h2 class="section__title">Skills & Tools</h2>
+        <div class="section__line"></div>
+      </div>
+      <div class="skills__grid">
+        <div class="skill-card reveal" id="skill-languages">
+          <div class="skill-card__icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </div>
+          <h3 class="skill-card__title">Languages</h3>
+          <div class="skill-card__tags">
+            <span class="tag">Java</span>
+            <span class="tag">Python</span>
+            <span class="tag">C</span>
+            <span class="tag">C++</span>
+            <span class="tag">JavaScript</span>
+          </div>
+        </div>
+        <div class="skill-card reveal" id="skill-web">
+          <div class="skill-card__icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          </div>
+          <h3 class="skill-card__title">Web</h3>
+          <div class="skill-card__tags">
+            <span class="tag">HTML5</span>
+            <span class="tag">CSS3</span>
+            <span class="tag">JavaScript</span>
+          </div>
+        </div>
+        <div class="skill-card reveal" id="skill-databases">
+          <div class="skill-card__icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+          </div>
+          <h3 class="skill-card__title">Databases & Tools</h3>
+          <div class="skill-card__tags">
+            <span class="tag">Oracle SQL</span>
+            <span class="tag">Git</span>
+            <span class="tag">Power BI</span>
+            <span class="tag">VS Code</span>
+            <span class="tag">Google Colab</span>
+          </div>
+        </div>
+        <div class="skill-card reveal" id="skill-ai">
+          <div class="skill-card__icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          </div>
+          <h3 class="skill-card__title">AI & CS Concepts</h3>
+          <div class="skill-card__tags">
+            <span class="tag">Machine Learning</span>
+            <span class="tag">Deep Learning</span>
+            <span class="tag">Computer Vision</span>
+            <span class="tag">OOP</span>
+            <span class="tag">Data Structures</span>
+            <span class="tag">SDLC</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__number">03</span>
+        <h2 class="section__title">Projects</h2>
+        <div class="section__line"></div>
+      </div>
+      <div class="projects__list">
+
+        <article class="project-card reveal" id="project-fer">
+          <div class="project-card__number">01</div>
+          <div class="project-card__content">
+            <div class="project-card__year">2025</div>
+            <h3 class="project-card__title">Facial Expression Recognition & Emoji Mapping</h3>
+            <p class="project-card__description">
+              Developed a CNN-based computer vision model for facial expression recognition using the FER-2013 dataset. Includes preprocessing, normalization, model training, and emotion-to-emoji mapping for real-time visual feedback.
+            </p>
+            <div class="project-card__tags">
+              <span class="tag tag--project">Python</span>
+              <span class="tag tag--project">CNN</span>
+              <span class="tag tag--project">Computer Vision</span>
+              <span class="tag tag--project">FER-2013</span>
+            </div>
+          </div>
+          <div class="project-card__visual">
+            <div class="project-card__emoji-grid" aria-hidden="true">
+              <span>😊</span><span>😢</span><span>😠</span>
+              <span>😲</span><span>😐</span><span>😨</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal" id="project-iot">
+          <div class="project-card__number">02</div>
+          <div class="project-card__content">
+            <div class="project-card__year">2024</div>
+            <h3 class="project-card__title">IoT-Enabled Fire Alarm System</h3>
+            <p class="project-card__description">
+              Built an IoT-based fire detection system using sensors and embedded hardware. Features real-time monitoring, automated smoke and fire detection, and instant alert notifications through integrated sensor networks.
+            </p>
+            <div class="project-card__tags">
+              <span class="tag tag--project">Raspberry Pi</span>
+              <span class="tag tag--project">Python</span>
+              <span class="tag tag--project">IoT</span>
+              <span class="tag tag--project">Sensors</span>
+            </div>
+          </div>
+          <div class="project-card__visual">
+            <div class="project-card__iot-visual" aria-hidden="true">
+              <div class="pulse-ring"></div>
+              <div class="pulse-ring pulse-ring--2"></div>
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal" id="project-hotel">
+          <div class="project-card__number">03</div>
+          <div class="project-card__content">
+            <div class="project-card__year">2023</div>
+            <h3 class="project-card__title">Hotel Management System</h3>
+            <p class="project-card__description">
+              Developed a backend-driven system for booking, billing, and customer data management. Features comprehensive validation, error handling, and an organized data flow for streamlined hotel operations.
+            </p>
+            <div class="project-card__tags">
+              <span class="tag tag--project">Python</span>
+              <span class="tag tag--project">Backend</span>
+              <span class="tag tag--project">Database</span>
+            </div>
+          </div>
+          <div class="project-card__visual">
+            <div class="project-card__terminal" aria-hidden="true">
+              <div class="terminal__bar">
+                <span class="terminal__dot"></span>
+                <span class="terminal__dot"></span>
+                <span class="terminal__dot"></span>
+              </div>
+              <div class="terminal__body">
+                <p><span class="terminal__prompt">></span> python hotel_mgmt.py</p>
+                <p class="terminal__output">System initialized...</p>
+                <p class="terminal__output">Rooms loaded: 42</p>
+                <p><span class="terminal__prompt">></span> <span class="terminal__cursor">_</span></p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal" id="project-water">
+          <div class="project-card__number">04</div>
+          <div class="project-card__content">
+            <div class="project-card__year">2025</div>
+            <h3 class="project-card__title">Water Conservation App</h3>
+            <p class="project-card__description">
+              A mobile application built with React Native and Expo for estate-level water conservation management. Features onboarding flow, dashboard with real-time analytics, and resident management capabilities.
+            </p>
+            <div class="project-card__tags">
+              <span class="tag tag--project">TypeScript</span>
+              <span class="tag tag--project">React Native</span>
+              <span class="tag tag--project">Expo</span>
+            </div>
+          </div>
+          <div class="project-card__visual">
+            <div class="project-card__water-visual" aria-hidden="true">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+              <div class="water-wave"></div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section class="section experience" id="experience">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__number">04</span>
+        <h2 class="section__title">Experience</h2>
+        <div class="section__line"></div>
+      </div>
+      <div class="experience__list-container reveal">
+        <div class="experience__item">
+          <div class="experience__timeline-dot"></div>
+          <div class="experience__card" id="experience-dalm">
+            <div class="experience__meta">
+              <span class="experience__period">Current</span>
+              <span class="experience__type">Internship</span>
+            </div>
+            <h3 class="experience__role">Mobile App Developer Intern</h3>
+            <p class="experience__company">Dalm Solutions Pvt. Ltd.</p>
+            <ul class="experience__list">
+              <li>Developing a comprehensive Water Conservation App for an NGO to manage tracking and resources.</li>
+              <li>Implementing front-end and cross-platform mobile interfaces using React Native and Expo.</li>
+              <li>Integrating real-time features, state management, and optimizing application performance.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="experience__item">
+          <div class="experience__timeline-dot"></div>
+          <div class="experience__card" id="experience-cranes">
+            <div class="experience__meta">
+              <span class="experience__period">Mar 2024 — Apr 2024</span>
+              <span class="experience__type">Internship</span>
+            </div>
+            <h3 class="experience__role">Project Intern</h3>
+            <p class="experience__company">Cranes Varsity Pvt. Ltd.</p>
+            <ul class="experience__list">
+              <li>Developed IoT solutions using Raspberry Pi and Python for real-time sensor data processing</li>
+              <li>Implemented an IoT-based Fire Alarm System with fire and smoke detection capabilities</li>
+              <li>Integrated sensors and designed automated alert mechanisms for emergency response</li>
+              <li>Performed rigorous testing and debugging to improve system reliability</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications Section -->
+  <section class="section certifications" id="certifications">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__number">05</span>
+        <h2 class="section__title">Certifications</h2>
+        <div class="section__line"></div>
+      </div>
+      <div class="certs__grid">
+        <div class="cert-card cert-card--featured reveal" id="cert-azure">
+          <div class="cert-card__badge">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 9l6 6 6-6"/><path d="M12 3v12"/><path d="M5 21h14"/></svg>
+          </div>
+          <div class="cert-card__provider">Microsoft</div>
+          <h3 class="cert-card__title">Azure AI Fundamentals</h3>
+          <p class="cert-card__code">AI-900</p>
+          <div class="cert-card__verified">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+            Verified
+          </div>
+        </div>
+        <div class="cert-card reveal" id="cert-python">
+          <div class="cert-card__provider">HackerRank</div>
+          <h3 class="cert-card__title">Python (Basic)</h3>
+          <div class="cert-card__verified">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+            Verified
+          </div>
+        </div>
+        <div class="cert-card reveal" id="cert-genai">
+          <div class="cert-card__provider">Coursera</div>
+          <h3 class="cert-card__title">Generative AI: Introduction & Applications</h3>
+          <div class="cert-card__verified">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+            Verified
+          </div>
+        </div>
+        <div class="cert-card reveal" id="cert-seo">
+          <div class="cert-card__provider">Semrush</div>
+          <h3 class="cert-card__title">Technical SEO & AI Search Essentials</h3>
+          <div class="cert-card__verified">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+            Verified
+          </div>
+        </div>
+        <div class="cert-card reveal" id="cert-cloud">
+          <div class="cert-card__provider">Infosys Springboard</div>
+          <h3 class="cert-card__title">Introduction to Cloud Computing</h3>
+          <div class="cert-card__verified">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+            Verified
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section class="section education" id="education">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__number">06</span>
+        <h2 class="section__title">Education</h2>
+        <div class="section__line"></div>
+      </div>
+      <div class="education__timeline">
+        <div class="edu-card reveal" id="edu-mca">
+          <div class="edu-card__dot"></div>
+          <div class="edu-card__content">
+            <span class="edu-card__period">Dec 2024 — Present</span>
+            <h3 class="edu-card__degree">MCA — Master of Computer Applications</h3>
+            <p class="edu-card__school">Reva University, Bengaluru</p>
+            <span class="edu-card__badge">Pursuing</span>
+          </div>
+        </div>
+        <div class="edu-card reveal" id="edu-bca">
+          <div class="edu-card__dot"></div>
+          <div class="edu-card__content">
+            <span class="edu-card__period">Sept 2021 — July 2024</span>
+            <h3 class="edu-card__degree">BCA — Bachelor of Computer Applications</h3>
+            <p class="edu-card__school">Acharya Institute of Graduate Studies, Bengaluru</p>
+            <span class="edu-card__badge edu-card__badge--score">8.88 CGPA</span>
+          </div>
+        </div>
+        <div class="edu-card reveal" id="edu-pu">
+          <div class="edu-card__dot"></div>
+          <div class="edu-card__content">
+            <span class="edu-card__period">2019 — 2021</span>
+            <h3 class="edu-card__degree">PU — PCMC</h3>
+            <p class="edu-card__school">KLE's Independent PU College, Bengaluru</p>
+            <span class="edu-card__badge edu-card__badge--score">81.17%</span>
+          </div>
+        </div>
+        <div class="edu-card reveal" id="edu-school">
+          <div class="edu-card__dot"></div>
+          <div class="edu-card__content">
+            <span class="edu-card__period">2006 — 2019</span>
+            <h3 class="edu-card__degree">Class X — ICSE</h3>
+            <p class="edu-card__school">VLS International School, Bengaluru</p>
+            <span class="edu-card__badge edu-card__badge--score">76.33%</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section__header reveal">
+        <span class="section__number">07</span>
+        <h2 class="section__title">Get In Touch</h2>
+        <div class="section__line"></div>
+      </div>
+      <div class="contact__content reveal">
+        <p class="contact__text">
+          I'm currently looking for new opportunities and my inbox is always open. Whether you have a question or just want to say hello — I'll do my best to get back to you.
+        </p>
+        <a href="mailto:vaibhavm0704@gmail.com" class="btn btn--primary btn--large" id="contact-email-btn">
+          Say Hello
+        </a>
+        <div class="contact__links">
+          <a href="https://github.com/vaibhavm0704" target="_blank" rel="noopener" class="contact__link" id="contact-github">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            GitHub
+          </a>
+          <a href="https://linkedin.com/in/vaibhav-m-b12a25391" target="_blank" rel="noopener" class="contact__link" id="contact-linkedin">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            LinkedIn
+          </a>
+          <a href="tel:+919513082159" class="contact__link" id="contact-phone">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            +91 9513082159
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer__text">
+        Designed & Built by <strong>Vaibhav M</strong> — 2025
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
