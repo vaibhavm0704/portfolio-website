@@ -164,6 +164,25 @@
     });
   });
 
+  // ---------- Magnetic Elements ----------
+  const magneticEls = document.querySelectorAll('.btn, .hero__social-link, .contact__link');
+
+  magneticEls.forEach((el) => {
+    el.addEventListener('mousemove', (e) => {
+      const rect = el.getBoundingClientRect();
+      const h = rect.width / 2;
+      const x = e.clientX - rect.left - h;
+      const y = e.clientY - rect.top - (rect.height / 2);
+      
+      const pull = 0.2;
+      el.style.transform = `translate(${x * pull}px, ${y * pull}px)`;
+    });
+    
+    el.addEventListener('mouseleave', () => {
+      el.style.transform = '';
+    });
+  });
+
   // ---------- Print current year in footer ----------
   const footerText = document.querySelector('.footer__text');
   if (footerText) {
