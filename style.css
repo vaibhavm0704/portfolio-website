@@ -655,6 +655,38 @@ img {
 }
 
 /* Project visuals */
+.project-card__ai-visual {
+  position: relative;
+  color: var(--accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 80px;
+  height: 80px;
+  overflow: hidden;
+  border: 1px solid var(--accent-glow);
+  border-radius: 8px;
+  background: rgba(212, 168, 84, 0.05);
+}
+
+.ai-scan-line {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--accent);
+  box-shadow: 0 0 8px var(--accent);
+  animation: scan 3s ease-in-out infinite;
+}
+
+@keyframes scan {
+  0%, 100% { transform: translateY(0); opacity: 0; }
+  10% { opacity: 1; }
+  90% { opacity: 1; }
+  50% { transform: translateY(80px); }
+}
+
 .project-card__visual {
   display: flex;
   align-items: center;
