@@ -183,6 +183,29 @@
     });
   });
 
+  // ---------- Ambient Cursor Glow ----------
+  const cursorGlow = document.getElementById('cursorGlow');
+  if (cursorGlow) {
+    let glowX = window.innerWidth / 2;
+    let glowY = window.innerHeight / 2;
+    let tgtX = glowX;
+    let tgtY = glowY;
+
+    document.addEventListener('mousemove', (e) => {
+      tgtX = e.clientX;
+      tgtY = e.clientY;
+    });
+
+    const updateGlow = () => {
+      // Smooth lerp for a delayed tracking effect
+      glowX += (tgtX - glowX) * 0.15;
+      glowY += (tgtY - glowY) * 0.15;
+      cursorGlow.style.transform = `translate(${glowX - 300}px, ${glowY - 300}px)`;
+      requestAnimationFrame(updateGlow);
+    };
+    updateGlow();
+  }
+
   // ---------- Print current year in footer ----------
   const footerText = document.querySelector('.footer__text');
   if (footerText) {
